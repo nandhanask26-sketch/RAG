@@ -47,6 +47,10 @@ The project follows these steps:
 7. **Similarity Search:** ChromaDB retrieves the top 3 relevant text chunks.
 8. **Answer Generation:** Google Gemini uses the retrieved context to generate the final answer.
 
+## 📸 project screenshot
+<img width="948" height="723" alt="image" src="https://github.com/user-attachments/assets/a9465578-3493-4033-865f-184f56847943" />
+
+
 ## 🏗️ Project Architecture
 
 ```text
